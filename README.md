@@ -1,5 +1,3 @@
-# Boosting & Additive Trees (ESL Ch. 10) — Theoretical README
-
 This project implements a full **gradient boosted decision tree (GBDT)** pipeline and explains it using the vocabulary of **Chapter 10: Boosting and Additive Trees** from *The Elements of Statistical Learning (ESL)*. It attempts to solve this [challenge](https://hub.crunchdao.com/competitions/structural-break).
 
 The code constructs a rich feature map $\phi(x)$ from paired time series segments $(A,B)$ and learns an **additive model in tree basis functions** by **forward stagewise optimization** of **binomial deviance**, with **shrinkage** and **stochastic subsampling**. Cross-validated early stopping and pre-boosting screening regularize the fit; artifacts persist the fitted ensemble and the exact feature map used.
